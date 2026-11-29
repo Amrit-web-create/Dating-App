@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.RealCall" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FFFAF6EA</item>
+        <item name="android:statusBarColor">#FFFAF6EA</item>
+        <item name="android:navigationBarColor">#FFFAF6EA</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
